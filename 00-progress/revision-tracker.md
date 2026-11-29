@@ -8,14 +8,14 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Problem | Solved | Done | R1 | R2 | R3 | R4 | R5 | R6 | Next due |
 |---|---|:---:|---|---|---|---|---|---|---|
-| [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 2/6 | ✅ 23 Nov | ✅ 25 Nov | ⬜ 29 Nov | · 07 Dec | · 22 Dec | · 21 Jan | 🔴 29 Nov 2026 (today) |
-| [Count Subarrays With Loose Bounds](../01-arrays/count-array-loose-bound.py) | 25 Oct 2026 | 4/6 | ✅ 26 Oct | ✅ 02 Nov | ✅ 06 Nov | ✅ 14 Nov | ⬜ 29 Nov | · 29 Dec | 🔴 29 Nov 2026 (today) |
-| [Two Sum II - Input Array Is Sorted](../04-two-pointers/two_sum_2.py) | 22 Nov 2026 | 2/6 | ✅ 23 Nov | ✅ 25 Nov | ⬜ 29 Nov | · 07 Dec | · 22 Dec | · 21 Jan | 🔴 29 Nov 2026 (today) |
 | [Best Time to Buy and Sell Stock](../05-sliding-window/buy_and_sell.py) | 23 Nov 2026 | 2/6 | ✅ 24 Nov | ✅ 27 Nov | ⬜ 01 Dec | · 09 Dec | · 24 Dec | · 23 Jan | 01 Dec 2026 |
 | [Longest Substring Without Repeating Characters](../05-sliding-window/longest_substring_without_repeating_char.py) | 23 Nov 2026 | 2/6 | ✅ 24 Nov | ✅ 27 Nov | ⬜ 01 Dec | · 09 Dec | · 24 Dec | · 23 Jan | 01 Dec 2026 |
 | [Valid Palindrome](../04-two-pointers/valid_palindrome.py) | 29 Sep 2026 | 5/6 | ✅ 30 Sep | ✅ 02 Oct | ✅ 06 Oct | ✅ 14 Oct | ✅ 02 Nov | ⬜ 02 Dec | 02 Dec 2026 |
+| [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
+| [Two Sum II - Input Array Is Sorted](../04-two-pointers/two_sum_2.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
 | [Longest Consecutive Sequence](../01-arrays/longest_consecutive_sequence.py) | 08 Oct 2026 | 5/6 | ✅ 09 Oct | ✅ 11 Oct | ✅ 15 Oct | ✅ 24 Oct | ✅ 09 Nov | ⬜ 09 Dec | 09 Dec 2026 |
 | [Plus One](../01-arrays/plus_one.py) | 17 Oct 2026 | 5/6 | ✅ 18 Oct | ✅ 20 Oct | ✅ 24 Oct | ✅ 02 Nov | ✅ 18 Nov | ⬜ 18 Dec | 18 Dec 2026 |
+| [Count Subarrays With Loose Bounds](../01-arrays/count-array-loose-bound.py) | 25 Oct 2026 | 5/6 | ✅ 26 Oct | ✅ 02 Nov | ✅ 06 Nov | ✅ 14 Nov | ✅ 29 Nov | ⬜ 29 Dec | 29 Dec 2026 |
 | [3Sum](../01-arrays/three-sum.py) | 21 Sep 2026 | 6/6 | ✅ 22 Sep | ✅ 24 Sep | ✅ 28 Sep | ✅ 06 Oct | ✅ 24 Oct | ✅ 23 Nov | 🎓 graduated |
 | [Concatenation of Array](../01-arrays/concatenation-of-array.py) | 23 Aug 2026 | 6/6 | ✅ 24 Aug | ✅ 26 Aug | ✅ 30 Aug | ✅ 07 Sep | ✅ 22 Sep | ✅ 24 Oct | 🎓 graduated |
 | [Contains Duplicate](../01-arrays/contains-duplicate.py) | 23 Aug 2026 | 6/6 | ✅ 24 Aug | ✅ 26 Aug | ✅ 30 Aug | ✅ 30 Aug | ✅ 14 Sep | ✅ 14 Oct | 🎓 graduated |
@@ -36,6 +36,9 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Revised on | Problem | Was scheduled | Result | Round |
 |---|---|---|:---:|:---:|
+| 29 Nov 2026 | Two Sum II - Input Array Is Sorted | 29 Nov 2026 | ✅ remembered | R3 |
+| 29 Nov 2026 | Count Subarrays With Loose Bounds | 29 Nov 2026 | ✅ remembered | R5 |
+| 29 Nov 2026 | Container With Most Water | 29 Nov 2026 | ✅ remembered | R3 |
 | 27 Nov 2026 | Longest Substring Without Repeating Characters | 26 Nov 2026 | ✅ remembered | R2 |
 | 27 Nov 2026 | Best Time to Buy and Sell Stock | 26 Nov 2026 | ✅ remembered | R2 |
 | 25 Nov 2026 | Two Sum II - Input Array Is Sorted | 25 Nov 2026 | ✅ remembered | R2 |
@@ -73,8 +76,5 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 | 18 Oct 2026 | Plus One | 18 Oct 2026 | ✅ remembered | R1 |
 | 18 Oct 2026 | Palindrome Number | 18 Oct 2026 | ✅ remembered | R5 |
 | 16 Oct 2026 | Happy Number | 16 Oct 2026 | ✅ remembered | R5 |
-| 15 Oct 2026 | Longest Consecutive Sequence | 15 Oct 2026 | ✅ remembered | R3 |
-| 14 Oct 2026 | Valid Palindrome | 14 Oct 2026 | ✅ remembered | R4 |
-| 14 Oct 2026 | Contains Duplicate | 14 Oct 2026 | ✅ remembered | R6 |
 
 <!-- DSA-TRACKER:END -->

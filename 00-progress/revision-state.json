@@ -144,8 +144,8 @@
       "title": "Container With Most Water",
       "path": "04-two-pointers/container_with_mx_water.py",
       "solved": "2026-11-22",
-      "rung": 2,
-      "anchor": "2026-11-25",
+      "rung": 3,
+      "anchor": "2026-11-29",
       "history": [
         {
           "date": "2026-11-23",
@@ -162,6 +162,14 @@
           "rung_from": 1,
           "rung_to": 2,
           "anchor_from": "2026-11-23"
+        },
+        {
+          "date": "2026-11-29",
+          "scheduled": "2026-11-29",
+          "result": "remembered",
+          "rung_from": 2,
+          "rung_to": 3,
+          "anchor_from": "2026-11-25"
         }
       ]
     },
@@ -226,8 +234,8 @@
       "title": "Count Subarrays With Loose Bounds",
       "path": "01-arrays/count-array-loose-bound.py",
       "solved": "2026-10-25",
-      "rung": 4,
-      "anchor": "2026-11-14",
+      "rung": 5,
+      "anchor": "2026-11-29",
       "history": [
         {
           "date": "2026-10-26",
@@ -260,6 +268,14 @@
           "rung_from": 3,
           "rung_to": 4,
           "anchor_from": "2026-11-06"
+        },
+        {
+          "date": "2026-11-29",
+          "scheduled": "2026-11-29",
+          "result": "remembered",
+          "rung_from": 4,
+          "rung_to": 5,
+          "anchor_from": "2026-11-14"
         }
       ]
     },
@@ -1041,8 +1057,8 @@
       "title": "Two Sum II - Input Array Is Sorted",
       "path": "04-two-pointers/two_sum_2.py",
       "solved": "2026-11-22",
-      "rung": 2,
-      "anchor": "2026-11-25",
+      "rung": 3,
+      "anchor": "2026-11-29",
       "history": [
         {
           "date": "2026-11-23",
@@ -1059,6 +1075,14 @@
           "rung_from": 1,
           "rung_to": 2,
           "anchor_from": "2026-11-23"
+        },
+        {
+          "date": "2026-11-29",
+          "scheduled": "2026-11-29",
+          "result": "remembered",
+          "rung_from": 2,
+          "rung_to": 3,
+          "anchor_from": "2026-11-25"
         }
       ]
     },
