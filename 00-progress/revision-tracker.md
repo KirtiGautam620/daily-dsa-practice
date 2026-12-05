@@ -8,6 +8,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Problem | Solved | Done | R1 | R2 | R3 | R4 | R5 | R6 | Next due |
 |---|---|:---:|---|---|---|---|---|---|---|
+| [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 0/6 | ⬜ 06 Dec | · 08 Dec | · 12 Dec | · 20 Dec | · 04 Jan | · 03 Feb | 06 Dec 2026 |
 | [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
 | [Two Sum II - Input Array Is Sorted](../04-two-pointers/two_sum_2.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
 | [Longest Consecutive Sequence](../01-arrays/longest_consecutive_sequence.py) | 08 Oct 2026 | 5/6 | ✅ 09 Oct | ✅ 11 Oct | ✅ 15 Oct | ✅ 24 Oct | ✅ 09 Nov | ⬜ 09 Dec | 09 Dec 2026 |
