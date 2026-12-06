@@ -8,9 +8,9 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Problem | Solved | Done | R1 | R2 | R3 | R4 | R5 | R6 | Next due |
 |---|---|:---:|---|---|---|---|---|---|---|
-| [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 0/6 | ⬜ 06 Dec | · 08 Dec | · 12 Dec | · 20 Dec | · 04 Jan | · 03 Feb | 🔴 06 Dec 2026 (today) |
 | [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
 | [Two Sum II - Input Array Is Sorted](../04-two-pointers/two_sum_2.py) | 22 Nov 2026 | 3/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ⬜ 07 Dec | · 22 Dec | · 21 Jan | 07 Dec 2026 |
+| [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 1/6 | ✅ 06 Dec | ⬜ 08 Dec | · 12 Dec | · 20 Dec | · 04 Jan | · 03 Feb | 08 Dec 2026 |
 | [Longest Consecutive Sequence](../01-arrays/longest_consecutive_sequence.py) | 08 Oct 2026 | 5/6 | ✅ 09 Oct | ✅ 11 Oct | ✅ 15 Oct | ✅ 24 Oct | ✅ 09 Nov | ⬜ 09 Dec | 09 Dec 2026 |
 | [Best Time to Buy and Sell Stock](../05-sliding-window/buy_and_sell.py) | 23 Nov 2026 | 3/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ⬜ 10 Dec | · 25 Dec | · 24 Jan | 10 Dec 2026 |
 | [Longest Substring Without Repeating Characters](../05-sliding-window/longest_substring_without_repeating_char.py) | 23 Nov 2026 | 3/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ⬜ 10 Dec | · 25 Dec | · 24 Jan | 10 Dec 2026 |
@@ -37,6 +37,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Revised on | Problem | Was scheduled | Result | Round |
 |---|---|---|:---:|:---:|
+| 06 Dec 2026 | Longest Repeating Character Replacement | 06 Dec 2026 | ✅ remembered | R1 |
 | 02 Dec 2026 | Valid Palindrome | 02 Dec 2026 | ✅ remembered | R6 |
 | 02 Dec 2026 | Longest Substring Without Repeating Characters | 01 Dec 2026 | ✅ remembered | R3 |
 | 02 Dec 2026 | Best Time to Buy and Sell Stock | 01 Dec 2026 | ✅ remembered | R3 |
@@ -76,6 +77,5 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 | 24 Oct 2026 | Longest Consecutive Sequence | 23 Oct 2026 | ✅ remembered | R4 |
 | 24 Oct 2026 | Concatenation of Array | 22 Oct 2026 | ✅ remembered | R6 |
 | 24 Oct 2026 | 3Sum | 21 Oct 2026 | ✅ remembered | R5 |
-| 20 Oct 2026 | Plus One | 20 Oct 2026 | ✅ remembered | R2 |
 
 <!-- DSA-TRACKER:END -->

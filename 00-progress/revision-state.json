@@ -511,9 +511,18 @@
       "title": "Longest Repeating Character Replacement",
       "path": "05-sliding-window/longet_rep_char_replace.py",
       "solved": "2026-12-05",
-      "rung": 0,
-      "anchor": "2026-12-05",
-      "history": []
+      "rung": 1,
+      "anchor": "2026-12-06",
+      "history": [
+        {
+          "date": "2026-12-06",
+          "scheduled": "2026-12-06",
+          "result": "remembered",
+          "rung_from": 0,
+          "rung_to": 1,
+          "anchor_from": "2026-12-05"
+        }
+      ]
     },
     "longest-substring-without-repeating-characters": {
       "title": "Longest Substring Without Repeating Characters",
