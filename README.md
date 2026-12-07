@@ -19,7 +19,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 
 <!-- DSA-STATS:START -->
 
-**24** problems solved across **19** active days · 🔥 **1-day streak** (best: 2) · started 23 Aug 2026
+**24** problems solved across **19** active days · 🔥 **0-day streak** (best: 2) · started 23 Aug 2026
 
 | Difficulty | Solved | Share | |
 |---|---:|---:|---|
@@ -34,7 +34,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 | 🟡 Hint | 7 | 29% |
 | 🔴 Solution | 1 | 4% |
 
-_Last updated: 06 Dec 2026_
+_Last updated: 07 Dec 2026_
 
 <!-- DSA-STATS:END -->
 
@@ -92,22 +92,24 @@ _Last updated: 06 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### ✅ Nothing due today
+### 🔴 Due Today · 2
 
-All caught up.
+| Problem | Topic | Revision |
+|---|---|---|
+| Container With Most Water | Two Pointers | 07 Dec |
+| Two Sum II - Input Array Is Sorted | Two Pointers | 07 Dec |
 
 ### ⏳ Upcoming
 
 | Date | Problems |
 |---|---:|
-| 07 Dec | 2 |
 | 08 Dec | 1 |
 | 09 Dec | 1 |
 | 10 Dec | 2 |
 | 18 Dec | 1 |
 | 29 Dec | 1 |
 
-_06 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
+_07 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
 
