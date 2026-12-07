@@ -92,12 +92,9 @@ _Last updated: 07 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 2
+### ✅ Nothing due today
 
-| Problem | Topic | Revision |
-|---|---|---|
-| Container With Most Water | Two Pointers | 07 Dec |
-| Two Sum II - Input Array Is Sorted | Two Pointers | 07 Dec |
+All caught up.
 
 ### ⏳ Upcoming
 
@@ -107,6 +104,7 @@ _Last updated: 07 Dec 2026_
 | 09 Dec | 1 |
 | 10 Dec | 2 |
 | 18 Dec | 1 |
+| 22 Dec | 2 |
 | 29 Dec | 1 |
 
 _07 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
