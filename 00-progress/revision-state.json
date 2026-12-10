@@ -62,8 +62,8 @@
       "title": "Best Time to Buy and Sell Stock",
       "path": "05-sliding-window/buy_and_sell.py",
       "solved": "2026-11-23",
-      "rung": 3,
-      "anchor": "2026-12-02",
+      "rung": 4,
+      "anchor": "2026-12-10",
       "history": [
         {
           "date": "2026-11-24",
@@ -88,6 +88,14 @@
           "rung_from": 2,
           "rung_to": 3,
           "anchor_from": "2026-11-27"
+        },
+        {
+          "date": "2026-12-10",
+          "scheduled": "2026-12-10",
+          "result": "remembered",
+          "rung_from": 3,
+          "rung_to": 4,
+          "anchor_from": "2026-12-02"
         }
       ]
     },
@@ -470,8 +478,8 @@
       "title": "Longest Consecutive Sequence",
       "path": "01-arrays/longest_consecutive_sequence.py",
       "solved": "2026-10-08",
-      "rung": 5,
-      "anchor": "2026-11-09",
+      "rung": 6,
+      "anchor": "2026-12-10",
       "history": [
         {
           "date": "2026-10-09",
@@ -512,6 +520,14 @@
           "rung_from": 4,
           "rung_to": 5,
           "anchor_from": "2026-10-24"
+        },
+        {
+          "date": "2026-12-10",
+          "scheduled": "2026-12-09",
+          "result": "remembered",
+          "rung_from": 5,
+          "rung_to": 6,
+          "anchor_from": "2026-11-09"
         }
       ]
     },
@@ -544,8 +560,8 @@
       "title": "Longest Substring Without Repeating Characters",
       "path": "05-sliding-window/longest_substring_without_repeating_char.py",
       "solved": "2026-11-23",
-      "rung": 3,
-      "anchor": "2026-12-02",
+      "rung": 4,
+      "anchor": "2026-12-10",
       "history": [
         {
           "date": "2026-11-24",
@@ -570,6 +586,14 @@
           "rung_from": 2,
           "rung_to": 3,
           "anchor_from": "2026-11-27"
+        },
+        {
+          "date": "2026-12-10",
+          "scheduled": "2026-12-10",
+          "result": "remembered",
+          "rung_from": 3,
+          "rung_to": 4,
+          "anchor_from": "2026-12-02"
         }
       ]
     },

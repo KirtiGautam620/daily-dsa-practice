@@ -92,18 +92,9 @@ _Last updated: 10 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 2
+### ✅ Nothing due today
 
-| Problem | Topic | Revision |
-|---|---|---|
-| Best Time to Buy and Sell Stock | Sliding Window | 10 Dec |
-| Longest Substring Without Repeating Characters | Sliding Window | 10 Dec |
-
-### ⚠️ Overdue · 1
-
-| Problem | Due | Overdue |
-|---|---|---:|
-| Longest Consecutive Sequence | 09 Dec | 1 day |
+All caught up.
 
 ### ⏳ Upcoming
 
@@ -112,6 +103,7 @@ _Last updated: 10 Dec 2026_
 | 12 Dec | 1 |
 | 18 Dec | 1 |
 | 22 Dec | 2 |
+| 25 Dec | 2 |
 | 29 Dec | 1 |
 
 _10 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
