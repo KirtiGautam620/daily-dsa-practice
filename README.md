@@ -92,17 +92,16 @@ _Last updated: 12 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 1
+### ✅ Nothing due today
 
-| Problem | Topic | Revision |
-|---|---|---|
-| Longest Repeating Character Replacement | Sliding Window | 12 Dec |
+All caught up.
 
 ### ⏳ Upcoming
 
 | Date | Problems |
 |---|---:|
 | 18 Dec | 1 |
+| 20 Dec | 1 |
 | 22 Dec | 2 |
 | 25 Dec | 2 |
 | 29 Dec | 1 |

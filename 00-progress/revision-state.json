@@ -535,8 +535,8 @@
       "title": "Longest Repeating Character Replacement",
       "path": "05-sliding-window/longet_rep_char_replace.py",
       "solved": "2026-12-05",
-      "rung": 2,
-      "anchor": "2026-12-08",
+      "rung": 3,
+      "anchor": "2026-12-12",
       "history": [
         {
           "date": "2026-12-06",
@@ -553,6 +553,14 @@
           "rung_from": 1,
           "rung_to": 2,
           "anchor_from": "2026-12-06"
+        },
+        {
+          "date": "2026-12-12",
+          "scheduled": "2026-12-12",
+          "result": "remembered",
+          "rung_from": 2,
+          "rung_to": 3,
+          "anchor_from": "2026-12-08"
         }
       ]
     },

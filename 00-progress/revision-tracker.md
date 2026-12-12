@@ -8,8 +8,8 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Problem | Solved | Done | R1 | R2 | R3 | R4 | R5 | R6 | Next due |
 |---|---|:---:|---|---|---|---|---|---|---|
-| [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 2/6 | ✅ 06 Dec | ✅ 08 Dec | ⬜ 12 Dec | · 20 Dec | · 04 Jan | · 03 Feb | 🔴 12 Dec 2026 (today) |
 | [Plus One](../01-arrays/plus_one.py) | 17 Oct 2026 | 5/6 | ✅ 18 Oct | ✅ 20 Oct | ✅ 24 Oct | ✅ 02 Nov | ✅ 18 Nov | ⬜ 18 Dec | 18 Dec 2026 |
+| [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 3/6 | ✅ 06 Dec | ✅ 08 Dec | ✅ 12 Dec | ⬜ 20 Dec | · 04 Jan | · 03 Feb | 20 Dec 2026 |
 | [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 4/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ✅ 07 Dec | ⬜ 22 Dec | · 21 Jan | 22 Dec 2026 |
 | [Two Sum II - Input Array Is Sorted](../04-two-pointers/two_sum_2.py) | 22 Nov 2026 | 4/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ✅ 07 Dec | ⬜ 22 Dec | · 21 Jan | 22 Dec 2026 |
 | [Best Time to Buy and Sell Stock](../05-sliding-window/buy_and_sell.py) | 23 Nov 2026 | 4/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ✅ 10 Dec | ⬜ 25 Dec | · 24 Jan | 25 Dec 2026 |
@@ -37,6 +37,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Revised on | Problem | Was scheduled | Result | Round |
 |---|---|---|:---:|:---:|
+| 12 Dec 2026 | Longest Repeating Character Replacement | 12 Dec 2026 | ✅ remembered | R3 |
 | 10 Dec 2026 | Longest Substring Without Repeating Characters | 10 Dec 2026 | ✅ remembered | R4 |
 | 10 Dec 2026 | Longest Consecutive Sequence | 09 Dec 2026 | ✅ remembered | R6 |
 | 10 Dec 2026 | Best Time to Buy and Sell Stock | 10 Dec 2026 | ✅ remembered | R4 |
@@ -76,6 +77,5 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 | 02 Nov 2026 | Group Anagrams | 01 Nov 2026 | ✅ remembered | R6 |
 | 02 Nov 2026 | Count Subarrays With Loose Bounds | 28 Oct 2026 | ✅ remembered | R2 |
 | 26 Oct 2026 | Longest Common Prefix | 26 Oct 2026 | ✅ remembered | R6 |
-| 26 Oct 2026 | Count Subarrays With Loose Bounds | 26 Oct 2026 | ✅ remembered | R1 |
 
 <!-- DSA-TRACKER:END -->
