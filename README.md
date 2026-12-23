@@ -34,7 +34,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 | 🟡 Hint | 7 | 29% |
 | 🔴 Solution | 1 | 4% |
 
-_Last updated: 22 Dec 2026_
+_Last updated: 23 Dec 2026_
 
 <!-- DSA-STATS:END -->
 
@@ -92,19 +92,14 @@ _Last updated: 22 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 2
-
-| Problem | Topic | Revision |
-|---|---|---|
-| Container With Most Water | Two Pointers | 22 Dec |
-| Two Sum II - Input Array Is Sorted | Two Pointers | 22 Dec |
-
-### ⚠️ Overdue · 2
+### ⚠️ Overdue · 4
 
 | Problem | Due | Overdue |
 |---|---|---:|
-| Plus One | 18 Dec | 4 days |
-| Longest Repeating Character Replacement | 20 Dec | 2 days |
+| Plus One | 18 Dec | 5 days |
+| Longest Repeating Character Replacement | 20 Dec | 3 days |
+| Container With Most Water | 22 Dec | 1 day |
+| Two Sum II - Input Array Is Sorted | 22 Dec | 1 day |
 
 ### ⏳ Upcoming
 
@@ -113,7 +108,7 @@ _Last updated: 22 Dec 2026_
 | 25 Dec | 2 |
 | 29 Dec | 1 |
 
-_22 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
+_23 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
 
