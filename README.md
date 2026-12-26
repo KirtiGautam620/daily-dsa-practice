@@ -34,7 +34,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 | 🟡 Hint | 7 | 29% |
 | 🔴 Solution | 1 | 4% |
 
-_Last updated: 25 Dec 2026_
+_Last updated: 26 Dec 2026_
 
 <!-- DSA-STATS:END -->
 
@@ -92,21 +92,16 @@ _Last updated: 25 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 2
-
-| Problem | Topic | Revision |
-|---|---|---|
-| Best Time to Buy and Sell Stock | Sliding Window | 25 Dec |
-| Longest Substring Without Repeating Characters | Sliding Window | 25 Dec |
-
-### ⚠️ Overdue · 4
+### ⚠️ Overdue · 6
 
 | Problem | Due | Overdue |
 |---|---|---:|
-| Plus One | 18 Dec | 7 days |
-| Longest Repeating Character Replacement | 20 Dec | 5 days |
-| Container With Most Water | 22 Dec | 3 days |
-| Two Sum II - Input Array Is Sorted | 22 Dec | 3 days |
+| Plus One | 18 Dec | 8 days |
+| Longest Repeating Character Replacement | 20 Dec | 6 days |
+| Container With Most Water | 22 Dec | 4 days |
+| Two Sum II - Input Array Is Sorted | 22 Dec | 4 days |
+| Best Time to Buy and Sell Stock | 25 Dec | 1 day |
+| Longest Substring Without Repeating Characters | 25 Dec | 1 day |
 
 ### ⏳ Upcoming
 
@@ -114,7 +109,7 @@ _Last updated: 25 Dec 2026_
 |---|---:|
 | 29 Dec | 1 |
 
-_25 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
+_26 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
 
