@@ -104,12 +104,6 @@ All caught up.
 | 13 Jan | 1 |
 | 28 Jan | 4 |
 
-### ⏳ Upcoming
-
-| Date | Problems |
-|---|---:|
-| 30 Dec | 1 |
-
 _29 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
