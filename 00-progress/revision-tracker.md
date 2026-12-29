@@ -15,6 +15,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 | [Best Time to Buy and Sell Stock](../05-sliding-window/buy_and_sell.py) | 23 Nov 2026 | 4/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ✅ 10 Dec | ⚠️ 25 Dec | · 24 Jan | ⚠️ 25 Dec 2026 (4d late) |
 | [Longest Substring Without Repeating Characters](../05-sliding-window/longest_substring_without_repeating_char.py) | 23 Nov 2026 | 4/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ✅ 10 Dec | ⚠️ 25 Dec | · 24 Jan | ⚠️ 25 Dec 2026 (4d late) |
 | [Count Subarrays With Loose Bounds](../01-arrays/count-array-loose-bound.py) | 25 Oct 2026 | 5/6 | ✅ 26 Oct | ✅ 02 Nov | ✅ 06 Nov | ✅ 14 Nov | ✅ 29 Nov | ⬜ 29 Dec | 🔴 29 Dec 2026 (today) |
+| [Running Sum of 1d Array](../01-arrays/running_sum_1d_array.py) | 29 Dec 2026 | 0/6 | ⬜ 30 Dec | · 01 Jan | · 05 Jan | · 13 Jan | · 28 Jan | · 27 Feb | 30 Dec 2026 |
 | [3Sum](../01-arrays/three-sum.py) | 21 Sep 2026 | 6/6 | ✅ 22 Sep | ✅ 24 Sep | ✅ 28 Sep | ✅ 06 Oct | ✅ 24 Oct | ✅ 23 Nov | 🎓 graduated |
 | [Concatenation of Array](../01-arrays/concatenation-of-array.py) | 23 Aug 2026 | 6/6 | ✅ 24 Aug | ✅ 26 Aug | ✅ 30 Aug | ✅ 07 Sep | ✅ 22 Sep | ✅ 24 Oct | 🎓 graduated |
 | [Contains Duplicate](../01-arrays/contains-duplicate.py) | 23 Aug 2026 | 6/6 | ✅ 24 Aug | ✅ 26 Aug | ✅ 30 Aug | ✅ 30 Aug | ✅ 14 Sep | ✅ 14 Oct | 🎓 graduated |

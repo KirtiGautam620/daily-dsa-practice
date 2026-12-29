@@ -19,19 +19,19 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 
 <!-- DSA-STATS:START -->
 
-**24** problems solved across **19** active days · 🔥 **0-day streak** (best: 2) · started 23 Aug 2026
+**25** problems solved across **20** active days · 🔥 **1-day streak** (best: 2) · started 23 Aug 2026
 
 | Difficulty | Solved | Share | |
 |---|---:|---:|---|
-| 🟩 Easy | 15 | 62% | `██████░░░░` |
-| 🟨 Medium | 9 | 38% | `████░░░░░░` |
+| 🟩 Easy | 16 | 64% | `██████░░░░` |
+| 🟨 Medium | 9 | 36% | `████░░░░░░` |
 | 🟥 Hard | 0 | 0% | `░░░░░░░░░░` |
-| **Total** | **24** | | |
+| **Total** | **25** | | |
 
 | How it was solved | Count | Share |
 |---|---:|---:|
-| 🟢 Independent | 16 | 67% |
-| 🟡 Hint | 7 | 29% |
+| 🟢 Independent | 17 | 68% |
+| 🟡 Hint | 7 | 28% |
 | 🔴 Solution | 1 | 4% |
 
 _Last updated: 29 Dec 2026_
@@ -46,7 +46,7 @@ _Last updated: 29 Dec 2026_
 
 | Topic | Solved | Easy | Med | Hard | Last solved | Status |
 |---|---:|---:|---:|---:|---|---|
-| [Arrays](01-arrays/) | 17 | 12 | 5 | 0 | 25 Oct | 💪 Strong |
+| [Arrays](01-arrays/) | 18 | 13 | 5 | 0 | 29 Dec | 💪 Strong |
 | Strings | 0 | 0 | 0 | 0 | — | 🔴 Not started |
 | Hashing | 0 | 0 | 0 | 0 | — | 🔴 Not started |
 | [Two Pointers](04-two-pointers/) | 4 | 2 | 2 | 0 | 22 Nov | 🟡 In progress |
@@ -73,6 +73,7 @@ _Last updated: 29 Dec 2026_
 
 | Date | Problem | Difficulty | Pattern | Result | Solution |
 |---|---|---|---|:---:|---|
+| 29 Dec | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array | 🟢 | [code](01-arrays/running_sum_1d_array.py) |
 | 05 Dec | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/) | Medium | Sliding Window | 🔴 | [code](05-sliding-window/longet_rep_char_replace.py) |
 | 23 Nov | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Sliding Window | 🟡 | [code](05-sliding-window/longest_substring_without_repeating_char.py) |
 | 23 Nov | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Sliding Window | 🟡 | [code](05-sliding-window/buy_and_sell.py) |
@@ -82,7 +83,6 @@ _Last updated: 29 Dec 2026_
 | 17 Oct | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array | 🟢 | [code](01-arrays/plus_one.py) |
 | 08 Oct | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | Medium | Array | 🟢 | [code](01-arrays/longest_consecutive_sequence.py) |
 | 29 Sep | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers | 🟢 | [code](04-two-pointers/valid_palindrome.py) |
-| 21 Sep | [3Sum](https://leetcode.com/problems/3sum/) | Easy | Array | 🟢 | [code](01-arrays/three-sum.py) |
 
 <!-- DSA-RECENT:END -->
 
@@ -108,6 +108,12 @@ _Last updated: 29 Dec 2026_
 | Two Sum II - Input Array Is Sorted | 22 Dec | 7 days |
 | Best Time to Buy and Sell Stock | 25 Dec | 4 days |
 | Longest Substring Without Repeating Characters | 25 Dec | 4 days |
+
+### ⏳ Upcoming
+
+| Date | Problems |
+|---|---:|
+| 30 Dec | 1 |
 
 _29 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 

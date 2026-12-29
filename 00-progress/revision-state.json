@@ -898,6 +898,14 @@
         }
       ]
     },
+    "running-sum-of-1d-array": {
+      "title": "Running Sum of 1d Array",
+      "path": "01-arrays/running_sum_1d_array.py",
+      "solved": "2026-12-29",
+      "rung": 0,
+      "anchor": "2026-12-29",
+      "history": []
+    },
     "set-mismatch": {
       "title": "Set Mismatch",
       "path": "01-arrays/set-mismatch.py",
