@@ -92,22 +92,17 @@ _Last updated: 29 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 1
+### ✅ Nothing due today
 
-| Problem | Topic | Revision |
-|---|---|---|
-| Count Subarrays With Loose Bounds | Array | 29 Dec |
+All caught up.
 
-### ⚠️ Overdue · 6
+### ⏳ Upcoming
 
-| Problem | Due | Overdue |
-|---|---|---:|
-| Plus One | 18 Dec | 11 days |
-| Longest Repeating Character Replacement | 20 Dec | 9 days |
-| Container With Most Water | 22 Dec | 7 days |
-| Two Sum II - Input Array Is Sorted | 22 Dec | 7 days |
-| Best Time to Buy and Sell Stock | 25 Dec | 4 days |
-| Longest Substring Without Repeating Characters | 25 Dec | 4 days |
+| Date | Problems |
+|---|---:|
+| 30 Dec | 1 |
+| 13 Jan | 1 |
+| 28 Jan | 4 |
 
 ### ⏳ Upcoming
 
