@@ -8,7 +8,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Problem | Solved | Done | R1 | R2 | R3 | R4 | R5 | R6 | Next due |
 |---|---|:---:|---|---|---|---|---|---|---|
-| [Running Sum of 1d Array](../01-arrays/running_sum_1d_array.py) | 29 Dec 2026 | 0/6 | ⬜ 30 Dec | · 01 Jan | · 05 Jan | · 13 Jan | · 28 Jan | · 27 Feb | 🔴 30 Dec 2026 (today) |
+| [Running Sum of 1d Array](../01-arrays/running_sum_1d_array.py) | 29 Dec 2026 | 1/6 | ✅ 30 Dec | ⬜ 01 Jan | · 05 Jan | · 13 Jan | · 28 Jan | · 27 Feb | 01 Jan 2027 |
 | [Longest Repeating Character Replacement](../05-sliding-window/longet_rep_char_replace.py) | 05 Dec 2026 | 4/6 | ✅ 06 Dec | ✅ 08 Dec | ✅ 12 Dec | ✅ 29 Dec | ⬜ 13 Jan | · 12 Feb | 13 Jan 2027 |
 | [Best Time to Buy and Sell Stock](../05-sliding-window/buy_and_sell.py) | 23 Nov 2026 | 5/6 | ✅ 24 Nov | ✅ 27 Nov | ✅ 02 Dec | ✅ 10 Dec | ✅ 29 Dec | ⬜ 28 Jan | 28 Jan 2027 |
 | [Container With Most Water](../04-two-pointers/container_with_mx_water.py) | 22 Nov 2026 | 5/6 | ✅ 23 Nov | ✅ 25 Nov | ✅ 29 Nov | ✅ 07 Dec | ✅ 29 Dec | ⬜ 28 Jan | 28 Jan 2027 |
@@ -38,6 +38,7 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 
 | Revised on | Problem | Was scheduled | Result | Round |
 |---|---|---|:---:|:---:|
+| 30 Dec 2026 | Running Sum of 1d Array | 30 Dec 2026 | ✅ remembered | R1 |
 | 29 Dec 2026 | Two Sum II - Input Array Is Sorted | 22 Dec 2026 | ✅ remembered | R5 |
 | 29 Dec 2026 | Plus One | 18 Dec 2026 | ✅ remembered | R6 |
 | 29 Dec 2026 | Longest Substring Without Repeating Characters | 25 Dec 2026 | ✅ remembered | R5 |
@@ -77,6 +78,5 @@ Ladder: **1 → 3 → 7 → 15 → 30 → 60 days** after the solve, each gap me
 | 09 Nov 2026 | Longest Consecutive Sequence | 08 Nov 2026 | ✅ remembered | R5 |
 | 06 Nov 2026 | Top K Frequent Elements | 05 Nov 2026 | ✅ remembered | R6 |
 | 06 Nov 2026 | Sort Colors | 03 Nov 2026 | ✅ remembered | R6 |
-| 06 Nov 2026 | Count Subarrays With Loose Bounds | 06 Nov 2026 | ✅ remembered | R3 |
 
 <!-- DSA-TRACKER:END -->

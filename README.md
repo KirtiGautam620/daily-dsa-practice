@@ -92,16 +92,15 @@ _Last updated: 30 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### 🔴 Due Today · 1
+### ✅ Nothing due today
 
-| Problem | Topic | Revision |
-|---|---|---|
-| Running Sum of 1d Array | Array | 30 Dec |
+All caught up.
 
 ### ⏳ Upcoming
 
 | Date | Problems |
 |---|---:|
+| 01 Jan | 1 |
 | 13 Jan | 1 |
 | 28 Jan | 4 |
 
