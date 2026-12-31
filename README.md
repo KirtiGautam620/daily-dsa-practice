@@ -19,7 +19,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 
 <!-- DSA-STATS:START -->
 
-**25** problems solved across **20** active days · 🔥 **1-day streak** (best: 2) · started 23 Aug 2026
+**25** problems solved across **20** active days · 🔥 **0-day streak** (best: 2) · started 23 Aug 2026
 
 | Difficulty | Solved | Share | |
 |---|---:|---:|---|
@@ -34,7 +34,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 | 🟡 Hint | 7 | 28% |
 | 🔴 Solution | 1 | 4% |
 
-_Last updated: 30 Dec 2026_
+_Last updated: 31 Dec 2026_
 
 <!-- DSA-STATS:END -->
 
@@ -104,7 +104,7 @@ All caught up.
 | 13 Jan | 1 |
 | 28 Jan | 4 |
 
-_30 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
+_31 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
 
