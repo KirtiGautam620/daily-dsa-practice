@@ -34,7 +34,7 @@ I'm using this repository to document my daily DSA practice, track my weaknesses
 | 🟡 Hint | 7 | 28% |
 | 🔴 Solution | 1 | 4% |
 
-_Last updated: 31 Dec 2026_
+_Last updated: 01 Jan 2027_
 
 <!-- DSA-STATS:END -->
 
@@ -92,19 +92,20 @@ _Last updated: 31 Dec 2026_
 
 <!-- DSA-REVISION:START -->
 
-### ✅ Nothing due today
+### 🔴 Due Today · 1
 
-All caught up.
+| Problem | Topic | Revision |
+|---|---|---|
+| Running Sum of 1d Array | Array | 01 Jan |
 
 ### ⏳ Upcoming
 
 | Date | Problems |
 |---|---:|
-| 01 Jan | 1 |
 | 13 Jan | 1 |
 | 28 Jan | 4 |
 
-_31 Dec 2026 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
+_01 Jan 2027 (IST) · mark done: `python scripts/revise.py "<problem>"` · full schedule: [revision-tracker.md](00-progress/revision-tracker.md)_
 
 <!-- DSA-REVISION:END -->
 
